@@ -4,7 +4,8 @@
   "internalChecksFilter": "strict",
   "minimumReleaseAge": "48 hours",
   "prCreation": "immediate",
-  "extends": ["config:recommended", "group:allNonMajor", "schedule:earlyMondays", "helpers:pinGitHubActionDigests"],
+  "pinDigests": true,
+  "extends": ["config:recommended", "group:allNonMajor", "schedule:earlyMondays"],
   "packageRules": [
     {
       "description": "Hermit releases have no timestamps, so a required release age would hold their updates forever",
